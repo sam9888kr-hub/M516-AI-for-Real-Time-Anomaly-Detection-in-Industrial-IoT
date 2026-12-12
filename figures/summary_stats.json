@@ -1,0 +1,815 @@
+{
+  "n_experiments": 33,
+  "skipped": [
+    "other/2"
+  ],
+  "total_seconds": 46806,
+  "anomalous_seconds": 13067,
+  "metrics": [
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.871075564506177,
+      "PR-AUC": 0.8686919113606348,
+      "precision": 0.7791758414595785,
+      "recall": 0.7812031853662382,
+      "F1": 0.7801881963856845,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 14.5,
+      "false alarms per hour": 34.62829020952949
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8826955538071168,
+      "PR-AUC": 0.8826031838769511,
+      "precision": 0.7767727930535456,
+      "recall": 0.8464085784120476,
+      "F1": 0.8100969701543222,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 18.0,
+      "false alarms per hour": 22.011781373499364
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8887154225287001,
+      "PR-AUC": 0.8886984688363401,
+      "precision": 0.7547026803555433,
+      "recall": 0.8635969407868801,
+      "F1": 0.8054861008971909,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 15.5,
+      "false alarms per hour": 21.743345015285957
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8884414070136267,
+      "PR-AUC": 0.8967518002439966,
+      "precision": 0.7503493571827837,
+      "recall": 0.8467239612079162,
+      "F1": 0.79562882015188,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 12.0,
+      "false alarms per hour": 25.501454030273656
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8917358352161984,
+      "PR-AUC": 0.8976732397792546,
+      "precision": 0.7952989502510269,
+      "recall": 0.8243317827012536,
+      "F1": 0.8095551511866507,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 21.0,
+      "false alarms per hour": 14.227126985310566
+    }
+  ],
+  "metrics_with_baseline": [
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.871075564506177,
+      "PR-AUC": 0.8686919113606348,
+      "precision": 0.7791758414595785,
+      "recall": 0.7812031853662382,
+      "F1": 0.7801881963856845,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 14.5,
+      "false alarms per hour": 34.62829020952949
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8826955538071168,
+      "PR-AUC": 0.8826031838769511,
+      "precision": 0.7767727930535456,
+      "recall": 0.8464085784120476,
+      "F1": 0.8100969701543222,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 18.0,
+      "false alarms per hour": 22.011781373499364
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8887154225287001,
+      "PR-AUC": 0.8886984688363401,
+      "precision": 0.7547026803555433,
+      "recall": 0.8635969407868801,
+      "F1": 0.8054861008971909,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 15.5,
+      "false alarms per hour": 21.743345015285957
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8884414070136267,
+      "PR-AUC": 0.8967518002439966,
+      "precision": 0.7503493571827837,
+      "recall": 0.8467239612079162,
+      "F1": 0.79562882015188,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 12.0,
+      "false alarms per hour": 25.501454030273656
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8917358352161984,
+      "PR-AUC": 0.8976732397792546,
+      "precision": 0.7952989502510269,
+      "recall": 0.8243317827012536,
+      "F1": 0.8095551511866507,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 21.0,
+      "false alarms per hour": 14.227126985310566
+    },
+    {
+      "model": "Isolation Forest (untuned)",
+      "ROC-AUC": 0.6786707548162683,
+      "PR-AUC": 0.6541726820332189,
+      "precision": 0.7817576009995835,
+      "recall": 0.14799337696128675,
+      "F1": 0.24887297798992308,
+      "event detection rate": 0.7878787878787878,
+      "median delay (s)": 39.5,
+      "false alarms per hour": 22.548654089926178
+    }
+  ],
+  "metrics_heldout": [
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.8603346092705632,
+      "PR-AUC": 0.8441448969494189,
+      "precision": 0.7268361581920904,
+      "recall": 0.8073423282083464,
+      "F1": 0.7649769585253456,
+      "event detection rate": 0.9411764705882353,
+      "median delay (s)": 10.5,
+      "false alarms per hour": 34.03361344537815
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8835837250745958,
+      "PR-AUC": 0.8806121367954312,
+      "precision": 0.7401781037192248,
+      "recall": 0.8867273297772199,
+      "F1": 0.8068522483940043,
+      "event detection rate": 1.0,
+      "median delay (s)": 11.0,
+      "false alarms per hour": 20.528211284513805
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8972260668973951,
+      "PR-AUC": 0.8943626753304182,
+      "precision": 0.7021354040281486,
+      "recall": 0.9079071226859116,
+      "F1": 0.791871921182266,
+      "event detection rate": 1.0,
+      "median delay (s)": 5.0,
+      "false alarms per hour": 22.148859543817526
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8980711981840479,
+      "PR-AUC": 0.8961239723145951,
+      "precision": 0.6984671980380135,
+      "recall": 0.8936303733919047,
+      "F1": 0.7840869984169592,
+      "event detection rate": 0.9411764705882353,
+      "median delay (s)": 7.5,
+      "false alarms per hour": 22.148859543817526
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.9005286630850398,
+      "PR-AUC": 0.901096443803923,
+      "precision": 0.7422322976396853,
+      "recall": 0.873235017257609,
+      "F1": 0.8024219707345204,
+      "event detection rate": 0.9411764705882353,
+      "median delay (s)": 9.5,
+      "false alarms per hour": 12.424969987995198
+    },
+    {
+      "model": "Isolation Forest (untuned)",
+      "ROC-AUC": 0.7219864772940064,
+      "PR-AUC": 0.7072350702192036,
+      "precision": 0.784147557328016,
+      "recall": 0.24678380922497647,
+      "F1": 0.3754176610978521,
+      "event detection rate": 0.8823529411764706,
+      "median delay (s)": 46.0,
+      "false alarms per hour": 33.493397358943575
+    }
+  ],
+  "by_group_auc": [
+    {
+      "group": "valve1",
+      "Isolation Forest (tuned)": 0.8824878294440166,
+      "PCA reconstruction error": 0.8817518718354207,
+      "Mahalanobis distance": 0.8796728628869617,
+      "Max |z| baseline": 0.8782097538950541,
+      "Ensemble (4 detectors)": 0.8823934556055544
+    },
+    {
+      "group": "valve2",
+      "Isolation Forest (tuned)": 0.9239207528716857,
+      "PCA reconstruction error": 0.9291599744130798,
+      "Mahalanobis distance": 0.9404855006944087,
+      "Max |z| baseline": 0.9428878387624087,
+      "Ensemble (4 detectors)": 0.9361124057027304
+    },
+    {
+      "group": "other",
+      "Isolation Forest (tuned)": 0.8407696420086792,
+      "PCA reconstruction error": 0.8695602637396775,
+      "Mahalanobis distance": 0.8839154718829294,
+      "Max |z| baseline": 0.8842814626214756,
+      "Ensemble (4 detectors)": 0.8895798192026733
+    }
+  ],
+  "by_group_detection": [
+    {
+      "group": "valve1",
+      "Isolation Forest (tuned)": 1.0,
+      "PCA reconstruction error": 0.9375,
+      "Mahalanobis distance": 0.9375,
+      "Max |z| baseline": 1.0,
+      "Ensemble (4 detectors)": 1.0
+    },
+    {
+      "group": "valve2",
+      "Isolation Forest (tuned)": 1.0,
+      "PCA reconstruction error": 1.0,
+      "Mahalanobis distance": 1.0,
+      "Max |z| baseline": 1.0,
+      "Ensemble (4 detectors)": 1.0
+    },
+    {
+      "group": "other",
+      "Isolation Forest (tuned)": 0.9230769230769231,
+      "PCA reconstruction error": 1.0,
+      "Mahalanobis distance": 1.0,
+      "Max |z| baseline": 0.9230769230769231,
+      "Ensemble (4 detectors)": 0.9230769230769231
+    }
+  ],
+  "fault_free": [
+    {
+      "index": "Isolation Forest (tuned)",
+      "alarmed share, first 20 min": 0.6625,
+      "alarmed share, whole run": 0.9397974906449482,
+      "alarm onsets per hour": 14.659916354831608
+    },
+    {
+      "index": "PCA reconstruction error",
+      "alarmed share, first 20 min": 0.805,
+      "alarmed share, whole run": 0.9742460928901607,
+      "alarm onsets per hour": 0.7924279110719789
+    },
+    {
+      "index": "Mahalanobis distance",
+      "alarmed share, first 20 min": 0.8591666666666666,
+      "alarmed share, whole run": 0.9813999559762272,
+      "alarm onsets per hour": 1.5848558221439577
+    },
+    {
+      "index": "Max |z| baseline",
+      "alarmed share, first 20 min": 0.9091666666666667,
+      "alarmed share, whole run": 0.9880035219018269,
+      "alarm onsets per hour": 0.7924279110719789
+    },
+    {
+      "index": "Ensemble (4 detectors)",
+      "alarmed share, first 20 min": 0.8516666666666667,
+      "alarmed share, whole run": 0.9804094210873872,
+      "alarm onsets per hour": 1.5848558221439577
+    }
+  ],
+  "fault_free_hours": 2.523888888888889,
+  "adaptive_metrics": [
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.6750677034567895,
+      "PR-AUC": 0.6788931497982506,
+      "precision": 0.7662582469368521,
+      "recall": 0.32050776630134825,
+      "F1": 0.45196797865243504,
+      "event detection rate": 1.0,
+      "median delay (s)": 28.0,
+      "false alarms per hour": 24.103049268612185
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.7368888519295229,
+      "PR-AUC": 0.7426526612628208,
+      "precision": 0.8195295270766969,
+      "recall": 0.5273988803910746,
+      "F1": 0.6417846006236506,
+      "event detection rate": 1.0,
+      "median delay (s)": 14.0,
+      "false alarms per hour": 23.579069936685833
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8488646250558031,
+      "PR-AUC": 0.8655067956828166,
+      "precision": 0.853869237064654,
+      "recall": 0.7403611133012694,
+      "F1": 0.7930743243243243,
+      "event detection rate": 1.0,
+      "median delay (s)": 9.0,
+      "false alarms per hour": 23.841059602649008
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8731418608572272,
+      "PR-AUC": 0.8883201870393838,
+      "precision": 0.8705707802408797,
+      "recall": 0.7864858471970354,
+      "F1": 0.8263949297874984,
+      "event detection rate": 1.0,
+      "median delay (s)": 9.0,
+      "false alarms per hour": 18.863255949348666
+    }
+  ],
+  "adaptive_fault_free": [
+    {
+      "index": "Isolation Forest (tuned)",
+      "alarmed share, whole run": 0.12082233948988566,
+      "alarm onsets per hour": 31.300902487343162
+    },
+    {
+      "index": "PCA reconstruction error",
+      "alarmed share, whole run": 0.9175461741424802,
+      "alarm onsets per hour": 5.150781421967863
+    },
+    {
+      "index": "Mahalanobis distance",
+      "alarmed share, whole run": 0.9732849604221636,
+      "alarm onsets per hour": 3.565925599823905
+    },
+    {
+      "index": "Max |z| baseline",
+      "alarmed share, whole run": 0.9367854001759015,
+      "alarm onsets per hour": 3.1697116442879154
+    }
+  ],
+  "sens_fit": [
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.8383470862225467,
+      "PR-AUC": 0.8184128710697091,
+      "precision": 0.7603753741606666,
+      "recall": 0.7410707245919735,
+      "F1": 0.7505989458552946,
+      "event detection rate": 0.9393939393939394,
+      "median delay (s)": 22.0,
+      "false alarms per hour": 34.46831428400455,
+      "fit_s": 100
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8835063989483294,
+      "PR-AUC": 0.8664674808271063,
+      "precision": 0.7156177156177156,
+      "recall": 0.8229914058188126,
+      "F1": 0.7655579595878104,
+      "event detection rate": 1.0,
+      "median delay (s)": 18.0,
+      "false alarms per hour": 20.896415534677757,
+      "fit_s": 100
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8838296645350501,
+      "PR-AUC": 0.8716562089381383,
+      "precision": 0.6881336106056668,
+      "recall": 0.8348971063628479,
+      "F1": 0.7544440882049089,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 14.0,
+      "false alarms per hour": 22.18897732032793,
+      "fit_s": 100
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8735481821933345,
+      "PR-AUC": 0.8699561576243423,
+      "precision": 0.6782320301039607,
+      "recall": 0.8384451628163684,
+      "F1": 0.7498765954446089,
+      "event detection rate": 1.0,
+      "median delay (s)": 14.0,
+      "false alarms per hour": 28.220932320028723,
+      "fit_s": 100
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8797945357447601,
+      "PR-AUC": 0.867887318836198,
+      "precision": 0.7580063148398737,
+      "recall": 0.7950011826854845,
+      "F1": 0.7760631133346161,
+      "event detection rate": 0.9393939393939394,
+      "median delay (s)": 20.0,
+      "false alarms per hour": 14.433606606426904,
+      "fit_s": 100
+    },
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.871075564506177,
+      "PR-AUC": 0.8686919113606348,
+      "precision": 0.7791758414595785,
+      "recall": 0.7812031853662382,
+      "F1": 0.7801881963856845,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 14.5,
+      "false alarms per hour": 34.62829020952949,
+      "fit_s": 200
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8826955538071168,
+      "PR-AUC": 0.8826031838769511,
+      "precision": 0.7767727930535456,
+      "recall": 0.8464085784120476,
+      "F1": 0.8100969701543222,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 18.0,
+      "false alarms per hour": 22.011781373499364,
+      "fit_s": 200
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8887154225287001,
+      "PR-AUC": 0.8886984688363401,
+      "precision": 0.7547026803555433,
+      "recall": 0.8635969407868801,
+      "F1": 0.8054861008971909,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 15.5,
+      "false alarms per hour": 21.743345015285957,
+      "fit_s": 200
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8884414070136267,
+      "PR-AUC": 0.8967518002439966,
+      "precision": 0.7503493571827837,
+      "recall": 0.8467239612079162,
+      "F1": 0.79562882015188,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 12.0,
+      "false alarms per hour": 25.501454030273656,
+      "fit_s": 200
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8917358352161984,
+      "PR-AUC": 0.8976732397792546,
+      "precision": 0.7952989502510269,
+      "recall": 0.8243317827012536,
+      "F1": 0.8095551511866507,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 21.0,
+      "false alarms per hour": 14.227126985310566,
+      "fit_s": 200
+    },
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.8632275587619711,
+      "PR-AUC": 0.8850123405240317,
+      "precision": 0.8394606741573034,
+      "recall": 0.7363399826539462,
+      "F1": 0.7845262096774194,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 17.0,
+      "false alarms per hour": 29.195925229947584,
+      "fit_s": 300
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8852818580438203,
+      "PR-AUC": 0.9080290233873997,
+      "precision": 0.8610331737910546,
+      "recall": 0.8226760230229441,
+      "F1": 0.8414176847707754,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 23.0,
+      "false alarms per hour": 18.87053703886856,
+      "fit_s": 300
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8860243452364152,
+      "PR-AUC": 0.9041713894339619,
+      "precision": 0.8319088319088319,
+      "recall": 0.851848931640779,
+      "F1": 0.8417608102843785,
+      "event detection rate": 1.0,
+      "median delay (s)": 16.0,
+      "false alarms per hour": 19.582632776184354,
+      "fit_s": 300
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8889894601163582,
+      "PR-AUC": 0.9140359995338989,
+      "precision": 0.8290438309156138,
+      "recall": 0.8381297800204999,
+      "F1": 0.8335620466575182,
+      "event detection rate": 0.9393939393939394,
+      "median delay (s)": 13.0,
+      "false alarms per hour": 22.074967856789637,
+      "fit_s": 300
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8902019824459152,
+      "PR-AUC": 0.9143149777825071,
+      "precision": 0.8573215476984657,
+      "recall": 0.8106126310809746,
+      "F1": 0.8333130699088146,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 24.5,
+      "false alarms per hour": 12.461675403026408,
+      "fit_s": 300
+    }
+  ],
+  "sens_persist": [
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.871075564506177,
+      "PR-AUC": 0.8686919113606348,
+      "precision": 0.7327889624102492,
+      "recall": 0.8207837262477332,
+      "F1": 0.7742943210978467,
+      "event detection rate": 1.0,
+      "median delay (s)": 6.0,
+      "false alarms per hour": 74.62530758332711,
+      "k": 3
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8826955538071168,
+      "PR-AUC": 0.8826031838769511,
+      "precision": 0.7485188968335036,
+      "recall": 0.8666719230465978,
+      "F1": 0.803273896521485,
+      "event detection rate": 1.0,
+      "median delay (s)": 6.0,
+      "false alarms per hour": 44.02356274699873,
+      "k": 3
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8887154225287001,
+      "PR-AUC": 0.8886984688363401,
+      "precision": 0.7290031397174255,
+      "recall": 0.8787353149885674,
+      "F1": 0.796896785956884,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 7.0,
+      "false alarms per hour": 42.14450823950488,
+      "k": 3
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8884414070136267,
+      "PR-AUC": 0.8967518002439966,
+      "precision": 0.7210509031198686,
+      "recall": 0.8655680832610582,
+      "F1": 0.786727819979934,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 6.5,
+      "false alarms per hour": 49.123853553053465,
+      "k": 3
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8917358352161984,
+      "PR-AUC": 0.8976732397792546,
+      "precision": 0.7468276708964388,
+      "recall": 0.8631238665930774,
+      "F1": 0.8007753922680224,
+      "event detection rate": 1.0,
+      "median delay (s)": 7.0,
+      "false alarms per hour": 50.19759898590709,
+      "k": 3
+    },
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.871075564506177,
+      "PR-AUC": 0.8686919113606348,
+      "precision": 0.7791758414595785,
+      "recall": 0.7812031853662382,
+      "F1": 0.7801881963856845,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 14.5,
+      "false alarms per hour": 34.62829020952949,
+      "k": 8
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8826955538071168,
+      "PR-AUC": 0.8826031838769511,
+      "precision": 0.7767727930535456,
+      "recall": 0.8464085784120476,
+      "F1": 0.8100969701543222,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 18.0,
+      "false alarms per hour": 22.011781373499364,
+      "k": 8
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8887154225287001,
+      "PR-AUC": 0.8886984688363401,
+      "precision": 0.7547026803555433,
+      "recall": 0.8635969407868801,
+      "F1": 0.8054861008971909,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 15.5,
+      "false alarms per hour": 21.743345015285957,
+      "k": 8
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8884414070136267,
+      "PR-AUC": 0.8967518002439966,
+      "precision": 0.7503493571827837,
+      "recall": 0.8467239612079162,
+      "F1": 0.79562882015188,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 12.0,
+      "false alarms per hour": 25.501454030273656,
+      "k": 8
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8917358352161984,
+      "PR-AUC": 0.8976732397792546,
+      "precision": 0.7795679238374222,
+      "recall": 0.8393124655050067,
+      "F1": 0.8083377629280888,
+      "event detection rate": 1.0,
+      "median delay (s)": 16.0,
+      "false alarms per hour": 25.23301767206025,
+      "k": 8
+    },
+    {
+      "model": "Isolation Forest (tuned)",
+      "ROC-AUC": 0.871075564506177,
+      "PR-AUC": 0.8686919113606348,
+      "precision": 0.8146299483648881,
+      "recall": 0.7463533864227706,
+      "F1": 0.7789984775542114,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 23.5,
+      "false alarms per hour": 16.643054209231227,
+      "k": 15
+    },
+    {
+      "model": "PCA reconstruction error",
+      "ROC-AUC": 0.8826955538071168,
+      "PR-AUC": 0.8826031838769511,
+      "precision": 0.7987893647996323,
+      "recall": 0.82196641173224,
+      "F1": 0.8102121706691537,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 28.0,
+      "false alarms per hour": 12.616508836030125,
+      "k": 15
+    },
+    {
+      "model": "Mahalanobis distance",
+      "ROC-AUC": 0.8887154225287001,
+      "PR-AUC": 0.8886984688363401,
+      "precision": 0.7746295627032888,
+      "recall": 0.8449893558306394,
+      "F1": 0.808281167508862,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 22.5,
+      "false alarms per hour": 12.079636119603311,
+      "k": 15
+    },
+    {
+      "model": "Max |z| baseline",
+      "ROC-AUC": 0.8884414070136267,
+      "PR-AUC": 0.8967518002439966,
+      "precision": 0.7747721040539539,
+      "recall": 0.8242529370022865,
+      "F1": 0.7987469437652813,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 23.0,
+      "false alarms per hour": 15.032436059950786,
+      "k": 15
+    },
+    {
+      "model": "Ensemble (4 detectors)",
+      "ROC-AUC": 0.8917358352161984,
+      "PR-AUC": 0.8976732397792546,
+      "precision": 0.8025497512437811,
+      "recall": 0.8140029961365608,
+      "F1": 0.8082358006810976,
+      "event detection rate": 0.9696969696969697,
+      "median delay (s)": 24.0,
+      "false alarms per hour": 11.811199761389904,
+      "k": 15
+    }
+  ],
+  "sensor_contrib": [
+    {
+      "group": "valve1",
+      "Accelerometer1RMS": -0.07120738495215606,
+      "Accelerometer2RMS": 0.02798887191913202,
+      "Current": -0.04642209603754738,
+      "Pressure": 5.551115123125783e-17,
+      "Voltage": 0.0038820752174399953,
+      "Volume Flow RateRMS": 22.738315078683936
+    },
+    {
+      "group": "valve2",
+      "Accelerometer1RMS": -0.007352770447234425,
+      "Accelerometer2RMS": 0.2167340696240166,
+      "Current": -0.02972595062984107,
+      "Pressure": 0.2623136474035022,
+      "Voltage": 0.1468144188418752,
+      "Volume Flow RateRMS": 19.455347479012122
+    },
+    {
+      "group": "other",
+      "Accelerometer1RMS": 1.6307387945920342,
+      "Accelerometer2RMS": 5.418051663670835,
+      "Current": 0.03476370163866882,
+      "Pressure": 0.0,
+      "Voltage": -0.04744599837406327,
+      "Volume Flow RateRMS": 5.279487055463873
+    }
+  ],
+  "delay_stats": [
+    {
+      "model": "Ensemble (4 detectors)",
+      "count": 32.0,
+      "mean": 28.4375,
+      "std": 24.14063299274322,
+      "min": 0.0,
+      "25%": 7.75,
+      "50%": 21.0,
+      "75%": 50.25,
+      "max": 85.0
+    },
+    {
+      "model": "Isolation Forest (tuned)",
+      "count": 32.0,
+      "mean": 24.8125,
+      "std": 28.164765794482733,
+      "min": 0.0,
+      "25%": 2.75,
+      "50%": 14.5,
+      "75%": 41.5,
+      "max": 112.0
+    },
+    {
+      "model": "Isolation Forest (untuned)",
+      "count": 26.0,
+      "mean": 52.61538461538461,
+      "std": 63.54153093722367,
+      "min": 0.0,
+      "25%": 15.75,
+      "50%": 39.5,
+      "75%": 58.75,
+      "max": 310.0
+    },
+    {
+      "model": "Mahalanobis distance",
+      "count": 32.0,
+      "mean": 22.96875,
+      "std": 22.42332365079689,
+      "min": 0.0,
+      "25%": 1.5,
+      "50%": 15.5,
+      "75%": 46.0,
+      "max": 67.0
+    },
+    {
+      "model": "Max |z| baseline",
+      "count": 32.0,
+      "mean": 22.21875,
+      "std": 22.062571392555604,
+      "min": 0.0,
+      "25%": 5.25,
+      "50%": 12.0,
+      "75%": 40.0,
+      "max": 67.0
+    },
+    {
+      "model": "PCA reconstruction error",
+      "count": 32.0,
+      "mean": 24.0,
+      "std": 22.22611077089287,
+      "min": 0.0,
+      "25%": 6.25,
+      "50%": 18.0,
+      "75%": 43.5,
+      "max": 67.0
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+name,group,fault,model,auc,ap,tp,fp,fn,tn,events,detected,false_onsets,normal_s
+other/1,other,Fluid leak and addition,Isolation Forest (tuned),0.7789200786697659,0.7472887671810372,110,28,78,210,1,1,4,238
+other/1,other,Fluid leak and addition,PCA reconstruction error,0.937555873413195,0.933322301703236,188,78,0,160,1,1,3,238
+other/1,other,Fluid leak and addition,Mahalanobis distance,0.9629000536384767,0.9620153940501923,188,115,0,123,1,1,2,238
+other/1,other,Fluid leak and addition,Max |z| baseline,0.9644198104773825,0.9646617221356978,188,133,0,105,1,1,2,238
+other/1,other,Fluid leak and addition,Ensemble (4 detectors),0.9601957804398356,0.9617213197627724,188,88,0,150,1,1,2,238
+other/1,other,Fluid leak and addition,Isolation Forest (untuned),0.7877033792240301,0.7546893883217929,42,1,146,237,1,1,1,238
+other/3,other,Fluid leak and addition,Isolation Forest (tuned),0.9661133046183298,0.9710440552162087,380,33,18,387,1,1,2,420
+other/3,other,Fluid leak and addition,PCA reconstruction error,0.9570471404642259,0.975530752897045,370,11,28,409,1,1,0,420
+other/3,other,Fluid leak and addition,Mahalanobis distance,0.9718234027279253,0.9831809195358615,379,53,19,367,1,1,3,420
+other/3,other,Fluid leak and addition,Max |z| baseline,0.9790679588418283,0.9869730289204509,381,44,17,376,1,1,3,420
+other/3,other,Fluid leak and addition,Ensemble (4 detectors),0.9764417324718833,0.9839607151521194,377,24,21,396,1,1,2,420
+other/3,other,Fluid leak and addition,Isolation Forest (untuned),0.5138789184015314,0.490179242799608,0,0,398,420,1,0,0,420
+other/4,other,Fluid leak and addition,Isolation Forest (tuned),0.8756999177347875,0.8726378699596311,33,0,362,477,1,1,0,477
+other/4,other,Fluid leak and addition,PCA reconstruction error,0.9050818671549505,0.9293255396418036,307,0,88,477,1,1,0,477
+other/4,other,Fluid leak and addition,Mahalanobis distance,0.9356845261789135,0.941758765376965,291,4,104,473,1,1,1,477
+other/4,other,Fluid leak and addition,Max |z| baseline,0.889971605233129,0.918582361372917,304,0,91,477,1,1,0,477
+other/4,other,Fluid leak and addition,Ensemble (4 detectors),0.9273412414085928,0.943704033125375,313,0,82,477,1,1,0,477
+other/4,other,Fluid leak and addition,Isolation Forest (untuned),0.5865403497598387,0.5116649595069275,1,0,394,477,1,1,0,477
+other/5,other,Rotor imbalance (sharp),Isolation Forest (tuned),0.9741784037558685,0.9624413145539906,403,168,7,258,1,1,5,426
+other/5,other,Rotor imbalance (sharp),PCA reconstruction error,0.9667010191228673,0.9048743434054441,403,185,7,241,1,1,2,426
+other/5,other,Rotor imbalance (sharp),Mahalanobis distance,0.9565670445436849,0.8768212323896059,407,210,3,216,1,1,1,426
+other/5,other,Rotor imbalance (sharp),Max |z| baseline,0.9997194549410283,0.9997116690832801,403,204,7,222,1,1,2,426
+other/5,other,Rotor imbalance (sharp),Ensemble (4 detectors),0.9828237718996908,0.9399354668787774,403,197,7,229,1,1,1,426
+other/5,other,Rotor imbalance (sharp),Isolation Forest (untuned),0.9424138325890301,0.9221720135249605,265,19,145,407,1,1,1,426
+other/6,other,Rotor imbalance (linear),Isolation Forest (tuned),0.9836994604442576,0.9714651017499276,402,302,0,124,1,1,4,426
+other/6,other,Rotor imbalance (linear),PCA reconstruction error,0.9980671758578001,0.9984611674737615,398,308,4,118,1,1,3,426
+other/6,other,Rotor imbalance (linear),Mahalanobis distance,0.9990715436900007,0.9990830323421813,402,313,0,113,1,1,3,426
+other/6,other,Rotor imbalance (linear),Max |z| baseline,0.9976992969425174,0.9983154906353195,402,317,0,109,1,1,4,426
+other/6,other,Rotor imbalance (linear),Ensemble (4 detectors),0.9998014621727045,0.9997941921607167,396,288,6,138,1,1,2,426
+other/6,other,Rotor imbalance (linear),Isolation Forest (untuned),0.9797608203115875,0.9787067592226796,391,72,11,354,1,1,9,426
+other/7,other,Rotor imbalance (step),Isolation Forest (tuned),0.9525583165678865,0.938270233612544,339,209,8,215,1,1,3,424
+other/7,other,Rotor imbalance (step),PCA reconstruction error,0.9624340710129955,0.8850645140007963,343,178,4,246,1,1,2,424
+other/7,other,Rotor imbalance (step),Mahalanobis distance,0.9952966124734924,0.9944980069416617,345,290,2,134,1,1,1,424
+other/7,other,Rotor imbalance (step),Max |z| baseline,0.9975395573922027,0.9982636015552149,339,287,8,137,1,1,2,424
+other/7,other,Rotor imbalance (step),Ensemble (4 detectors),0.998178456853896,0.9987057454059998,345,276,2,148,1,1,1,424
+other/7,other,Rotor imbalance (step),Isolation Forest (untuned),0.8947379152846501,0.8561237772053556,85,10,262,414,1,1,2,424
+other/8,other,Rotor imbalance (spike),Isolation Forest (tuned),0.6366720186834038,0.5606636999666006,352,261,51,164,1,1,4,425
+other/8,other,Rotor imbalance (spike),PCA reconstruction error,0.47114873741059704,0.4356066538865039,352,245,51,180,1,1,2,425
+other/8,other,Rotor imbalance (spike),Mahalanobis distance,0.48680192672602546,0.44069582213022196,403,296,0,129,1,1,3,425
+other/8,other,Rotor imbalance (spike),Max |z| baseline,0.48746168442563126,0.4396645035547023,370,311,33,114,1,1,6,425
+other/8,other,Rotor imbalance (spike),Ensemble (4 detectors),0.4957407677711283,0.44306993063599054,349,219,54,206,1,1,1,425
+other/8,other,Rotor imbalance (spike),Isolation Forest (untuned),0.26706174281126843,0.3545800765949893,32,180,371,245,1,1,12,425
+other/9,other,Rotor imbalance (exponential),Isolation Forest (tuned),0.9456282642450478,0.9386383492110878,388,35,13,389,1,1,4,424
+other/9,other,Rotor imbalance (exponential),PCA reconstruction error,0.9786383098856632,0.9848707053632816,379,122,22,302,1,1,4,424
+other/9,other,Rotor imbalance (exponential),Mahalanobis distance,0.9938067566931726,0.9944666847235778,401,246,0,178,1,1,2,424
+other/9,other,Rotor imbalance (exponential),Max |z| baseline,0.9981002681974309,0.9982902307079716,401,255,0,169,1,1,2,424
+other/9,other,Rotor imbalance (exponential),Ensemble (4 detectors),0.9970004234696278,0.9973104219369752,401,215,0,209,1,1,2,424
+other/9,other,Rotor imbalance (exponential),Isolation Forest (untuned),0.7687444125535219,0.7061251001576272,7,5,394,419,1,1,2,424
+other/10,other,Slow water increase,Isolation Forest (tuned),0.7829670996231176,0.8074446741999599,374,98,212,324,1,1,5,422
+other/10,other,Slow water increase,PCA reconstruction error,0.9041982757226276,0.9435682155739121,541,167,45,255,1,1,3,422
+other/10,other,Slow water increase,Mahalanobis distance,0.9088971741908352,0.9511074389868912,540,148,46,274,1,1,2,422
+other/10,other,Slow water increase,Max |z| baseline,0.8963937369587371,0.9402627869814867,537,179,49,243,1,1,1,422
+other/10,other,Slow water increase,Ensemble (4 detectors),0.9051364378952818,0.9461920195068239,476,77,110,345,1,1,3,422
+other/10,other,Slow water increase,Isolation Forest (untuned),0.8067668990505151,0.8602323884345875,199,11,387,411,1,1,3,422
+other/11,other,Sudden water increase,Isolation Forest (tuned),0.7366513567733081,0.6932605394830595,451,166,0,254,1,1,2,420
+other/11,other,Sudden water increase,PCA reconstruction error,0.9035265547460669,0.8864618275530598,431,134,20,286,1,1,4,420
+other/11,other,Sudden water increase,Mahalanobis distance,0.9241790729595607,0.8824218337953067,451,185,0,235,1,1,3,420
+other/11,other,Sudden water increase,Max |z| baseline,0.8822088480625065,0.7912593485882217,451,169,0,251,1,1,3,420
+other/11,other,Sudden water increase,Ensemble (4 detectors),0.9518583042973288,0.9528779936266114,438,155,13,265,1,1,2,420
+other/11,other,Sudden water increase,Isolation Forest (untuned),0.7782388343363953,0.7904644265912559,24,0,427,420,1,1,0,420
+other/12,other,Drain until cavitation,Isolation Forest (tuned),0.7909500693481276,0.7039616105249288,299,358,10,62,1,1,4,420
+other/12,other,Drain until cavitation,PCA reconstruction error,0.8709508398828788,0.8956734869247135,309,336,0,84,1,1,4,420
+other/12,other,Drain until cavitation,Mahalanobis distance,0.869086145785175,0.8954334902123746,309,362,0,58,1,1,3,420
+other/12,other,Drain until cavitation,Max |z| baseline,0.8675065495453844,0.894528254920919,309,364,0,56,1,1,3,420
+other/12,other,Drain until cavitation,Ensemble (4 detectors),0.8728001232855602,0.8987563996131299,309,330,0,90,1,1,3,420
+other/12,other,Drain until cavitation,Isolation Forest (untuned),0.8567036523347205,0.8743782714079145,245,52,64,368,1,1,14,420
+other/13,other,Two-phase flow (cavitation),Isolation Forest (tuned),0.5767685200645627,0.5045227224881902,0,0,265,339,1,0,0,339
+other/13,other,Two-phase flow (cavitation),PCA reconstruction error,0.47353481382534646,0.4502363295178222,15,20,250,319,1,1,1,339
+other/13,other,Two-phase flow (cavitation),Mahalanobis distance,0.5102688261813324,0.5009888608599478,20,9,245,330,1,1,1,339
+other/13,other,Two-phase flow (cavitation),Max |z| baseline,0.5923804753158569,0.5527189920742933,0,0,265,339,1,0,0,339
+other/13,other,Two-phase flow (cavitation),Ensemble (4 detectors),0.5258195580786998,0.49749312462893663,0,0,265,339,1,0,0,339
+other/13,other,Two-phase flow (cavitation),Isolation Forest (untuned),0.5363499749540825,0.5057788977996603,3,0,262,339,1,1,0,339
+other/14,other,Warmer water supply,Isolation Forest (tuned),0.929198535584367,0.9004492845010914,292,88,10,196,1,1,8,284
+other/14,other,Warmer water supply,PCA reconstruction error,0.9753987501165937,0.9249330609756081,291,32,11,252,1,1,0,284
+other/14,other,Warmer water supply,Mahalanobis distance,0.9765180486894879,0.9245304787045929,297,37,5,247,1,1,3,284
+other/14,other,Warmer water supply,Max |z| baseline,0.9431897677455461,0.8979745141096482,291,63,11,221,1,1,5,284
+other/14,other,Warmer water supply,Ensemble (4 detectors),0.9713995895905233,0.9168599814334448,294,41,8,243,1,1,2,284
+other/14,other,Warmer water supply,Isolation Forest (untuned),0.6515367036657028,0.6091983997716104,22,14,280,270,1,1,3,284
+valve1/0,valve1,Inlet valve closed,Isolation Forest (tuned),0.7375822738236375,0.7450341128688249,251,92,150,335,1,1,13,427
+valve1/0,valve1,Inlet valve closed,PCA reconstruction error,0.7258901925514083,0.6858513060532219,345,232,56,195,1,1,8,427
+valve1/0,valve1,Inlet valve closed,Mahalanobis distance,0.7189520344338217,0.6661156958855978,337,205,64,222,1,1,4,427
+valve1/0,valve1,Inlet valve closed,Max |z| baseline,0.7117247863946691,0.6952809352957057,215,76,186,351,1,1,4,427
+valve1/0,valve1,Inlet valve closed,Ensemble (4 detectors),0.746033043854065,0.7612334082544486,200,106,201,321,1,1,4,427
+valve1/0,valve1,Inlet valve closed,Isolation Forest (untuned),0.5066257073942777,0.45262644528175683,5,24,396,403,1,1,5,427
+valve1/1,valve1,Inlet valve closed,Isolation Forest (tuned),0.9638188773115554,0.9696957904804332,372,22,30,402,1,1,4,424
+valve1/1,valve1,Inlet valve closed,PCA reconstruction error,0.9054139678963673,0.8158287148991917,344,51,58,373,1,1,4,424
+valve1/1,valve1,Inlet valve closed,Mahalanobis distance,0.923079179573829,0.8259408264243675,374,41,28,383,1,1,3,424
+valve1/1,valve1,Inlet valve closed,Max |z| baseline,0.9542353093025437,0.9642614267281859,354,29,48,395,1,1,2,424
+valve1/1,valve1,Inlet valve closed,Ensemble (4 detectors),0.9363618229606684,0.8760944330199858,354,26,48,398,1,1,5,424
+valve1/1,valve1,Inlet valve closed,Isolation Forest (untuned),0.7013223974467286,0.6205384998511039,9,7,393,417,1,1,1,424
+valve1/2,valve1,Inlet valve closed,Isolation Forest (tuned),0.5907381571213076,0.49493737943010885,23,30,314,389,1,1,2,419
+valve1/2,valve1,Inlet valve closed,PCA reconstruction error,0.5633095614115847,0.4818383982911232,0,0,337,419,1,0,0,419
+valve1/2,valve1,Inlet valve closed,Mahalanobis distance,0.44904145096067366,0.3933237308270881,0,3,337,416,1,0,1,419
+valve1/2,valve1,Inlet valve closed,Max |z| baseline,0.37705289547672494,0.3594325099067972,27,101,310,318,1,1,4,419
+valve1/2,valve1,Inlet valve closed,Ensemble (4 detectors),0.4455075317096662,0.40295120948177665,38,81,299,338,1,1,2,419
+valve1/2,valve1,Inlet valve closed,Isolation Forest (untuned),0.44794374057208414,0.42940365034659767,0,0,337,419,1,0,0,419
+valve1/3,valve1,Inlet valve closed,Isolation Forest (tuned),0.9630401863715783,0.9695759716449583,337,11,67,414,1,1,2,425
+valve1/3,valve1,Inlet valve closed,PCA reconstruction error,0.9484682585905649,0.9663620587851647,345,0,59,425,1,1,0,425
+valve1/3,valve1,Inlet valve closed,Mahalanobis distance,0.9465346534653465,0.9638803566600145,336,0,68,425,1,1,0,425
+valve1/3,valve1,Inlet valve closed,Max |z| baseline,0.9637652882935352,0.9754165667547581,346,0,58,425,1,1,0,425
+valve1/3,valve1,Inlet valve closed,Ensemble (4 detectors),0.9374373907979033,0.9544772589600172,325,0,79,425,1,1,0,425
+valve1/3,valve1,Inlet valve closed,Isolation Forest (untuned),0.7515608619685498,0.7200502931414519,71,8,333,417,1,1,4,425
+valve1/4,valve1,Inlet valve closed,Isolation Forest (tuned),0.931158277581313,0.9231333592654861,247,8,102,419,1,1,4,427
+valve1/4,valve1,Inlet valve closed,PCA reconstruction error,0.9445991558350053,0.9416253870135723,250,11,99,416,1,1,3,427
+valve1/4,valve1,Inlet valve closed,Mahalanobis distance,0.9646296209309971,0.9677209003655709,279,5,70,422,1,1,1,427
+valve1/4,valve1,Inlet valve closed,Max |z| baseline,0.9810566154217807,0.985537076010995,334,22,15,405,1,1,5,427
+valve1/4,valve1,Inlet valve closed,Ensemble (4 detectors),0.9732658717110781,0.9758299315528823,306,2,43,425,1,1,0,427
+valve1/4,valve1,Inlet valve closed,Isolation Forest (untuned),0.6098320393496306,0.5249104991811545,0,0,349,427,1,0,0,427
+valve1/5,valve1,Inlet valve closed,Isolation Forest (tuned),0.8959941641393254,0.9291537792338471,321,56,82,376,1,1,6,432
+valve1/5,valve1,Inlet valve closed,PCA reconstruction error,0.8800948901755353,0.915649251034153,358,236,45,196,1,1,2,432
+valve1/5,valve1,Inlet valve closed,Mahalanobis distance,0.8797157889899825,0.9163566759050511,355,232,48,200,1,1,2,432
+valve1/5,valve1,Inlet valve closed,Max |z| baseline,0.8899141852770885,0.9242933803480445,340,222,63,210,1,1,3,432
+valve1/5,valve1,Inlet valve closed,Ensemble (4 detectors),0.8826624391140521,0.919193370135194,327,210,76,222,1,1,2,432
+valve1/5,valve1,Inlet valve closed,Isolation Forest (untuned),0.7502297582942745,0.7456849613972103,65,1,338,431,1,1,1,432
+valve1/6,valve1,Inlet valve closed,Isolation Forest (tuned),0.7994142980189491,0.8416050223846749,110,0,295,430,1,1,0,430
+valve1/6,valve1,Inlet valve closed,PCA reconstruction error,0.8574504737295435,0.9060269976476943,310,16,95,414,1,1,1,430
+valve1/6,valve1,Inlet valve closed,Mahalanobis distance,0.8717025552684468,0.9122122731307349,313,31,92,399,1,1,3,430
+valve1/6,valve1,Inlet valve closed,Max |z| baseline,0.853301751363767,0.9038963819828498,304,23,101,407,1,1,2,430
+valve1/6,valve1,Inlet valve closed,Ensemble (4 detectors),0.8527591157048522,0.9024560159615926,300,15,105,415,1,1,2,430
+valve1/6,valve1,Inlet valve closed,Isolation Forest (untuned),0.5505081826012058,0.5457209183757274,0,0,405,430,1,0,0,430
+valve1/7,valve1,Inlet valve closed,Isolation Forest (tuned),0.8959426092759426,0.9320313559446881,337,101,68,269,1,1,2,370
+valve1/7,valve1,Inlet valve closed,PCA reconstruction error,0.878425091758425,0.9196282950477943,329,56,76,314,1,1,2,370
+valve1/7,valve1,Inlet valve closed,Mahalanobis distance,0.910623957290624,0.9440652395336155,350,118,55,252,1,1,2,370
+valve1/7,valve1,Inlet valve closed,Max |z| baseline,0.9019452786119453,0.9366794052373408,345,114,60,256,1,1,1,370
+valve1/7,valve1,Inlet valve closed,Ensemble (4 detectors),0.9057991324657991,0.9387355760935228,336,85,69,285,1,1,3,370
+valve1/7,valve1,Inlet valve closed,Isolation Forest (untuned),0.6825291958625291,0.6716217523969067,37,8,368,362,1,1,2,370
+valve1/8,valve1,Inlet valve closed,Isolation Forest (tuned),0.9823352941176471,0.9820204022718707,388,34,12,391,1,1,2,425
+valve1/8,valve1,Inlet valve closed,PCA reconstruction error,0.9703352941176471,0.9777288360515874,380,105,20,320,1,1,4,425
+valve1/8,valve1,Inlet valve closed,Mahalanobis distance,0.9873117647058823,0.9916988377962095,388,108,12,317,1,1,5,425
+valve1/8,valve1,Inlet valve closed,Max |z| baseline,0.9917205882352942,0.9949024110028258,388,35,12,390,1,1,3,425
+valve1/8,valve1,Inlet valve closed,Ensemble (4 detectors),0.9918352941176471,0.9944793286841319,384,47,16,378,1,1,3,425
+valve1/8,valve1,Inlet valve closed,Isolation Forest (untuned),0.7606117647058823,0.685476876348665,16,8,384,417,1,1,2,425
+valve1/9,valve1,Inlet valve closed,Isolation Forest (tuned),0.8916599671432066,0.9173296442509564,370,272,32,155,1,1,7,427
+valve1/9,valve1,Inlet valve closed,PCA reconstruction error,0.9065212578792221,0.9389699917188602,345,139,57,288,1,1,8,427
+valve1/9,valve1,Inlet valve closed,Mahalanobis distance,0.8985750404884243,0.9360198883975146,330,37,72,390,1,1,3,427
+valve1/9,valve1,Inlet valve closed,Max |z| baseline,0.9004130401854893,0.9344009769900584,349,146,53,281,1,1,8,427
+valve1/9,valve1,Inlet valve closed,Ensemble (4 detectors),0.8914793712934158,0.9306347929282411,328,49,74,378,1,1,3,427
+valve1/9,valve1,Inlet valve closed,Isolation Forest (untuned),0.6969019073252007,0.683120051194244,53,7,349,420,1,1,1,427
+valve1/10,valve1,Inlet valve closed,Isolation Forest (tuned),0.9108039759755541,0.9429427476296449,342,22,59,404,1,1,4,426
+valve1/10,valve1,Inlet valve closed,PCA reconstruction error,0.9102771240911804,0.9469971570114326,342,1,59,425,1,1,1,426
+valve1/10,valve1,Inlet valve closed,Mahalanobis distance,0.9123552620795429,0.9481455855169689,345,11,56,415,1,1,2,426
+valve1/10,valve1,Inlet valve closed,Max |z| baseline,0.929460386592205,0.9550907439128908,342,11,59,415,1,1,1,426
+valve1/10,valve1,Inlet valve closed,Ensemble (4 detectors),0.9241918677484692,0.9524416549501559,337,6,64,420,1,1,1,426
+valve1/10,valve1,Inlet valve closed,Isolation Forest (untuned),0.4880814395935045,0.4984852692743409,22,4,379,422,1,1,2,426
+valve1/11,valve1,Inlet valve closed,Isolation Forest (tuned),0.8311677539001167,0.8760655083072026,295,57,104,366,1,1,4,423
+valve1/11,valve1,Inlet valve closed,PCA reconstruction error,0.8647564537822097,0.9070641237283079,316,166,83,257,1,1,5,423
+valve1/11,valve1,Inlet valve closed,Mahalanobis distance,0.8524858244903035,0.902432675602377,312,143,87,280,1,1,4,423
+valve1/11,valve1,Inlet valve closed,Max |z| baseline,0.8297872340425532,0.8903709373525005,299,86,100,337,1,1,2,423
+valve1/11,valve1,Inlet valve closed,Ensemble (4 detectors),0.8606741439888136,0.9024269963165799,292,93,107,330,1,1,1,423
+valve1/11,valve1,Inlet valve closed,Isolation Forest (untuned),0.5381420454208807,0.49797011333935326,0,0,399,423,1,0,0,423
+valve1/12,valve1,Inlet valve closed,Isolation Forest (tuned),0.9849624060150376,0.972695731335563,399,124,0,298,1,1,10,422
+valve1/12,valve1,Inlet valve closed,PCA reconstruction error,0.9658922186984048,0.8970013602830343,397,23,2,399,1,1,1,422
+valve1/12,valve1,Inlet valve closed,Mahalanobis distance,0.9661832305883191,0.8980348459422368,390,23,9,399,1,1,1,422
+valve1/12,valve1,Inlet valve closed,Max |z| baseline,0.9993288909477486,0.9993046276440408,399,157,0,265,1,1,7,422
+valve1/12,valve1,Inlet valve closed,Ensemble (4 detectors),0.9847189062704154,0.9460268183904298,399,31,0,391,1,1,3,422
+valve1/12,valve1,Inlet valve closed,Isolation Forest (untuned),0.4751808431030182,0.46793303052682644,2,0,397,422,1,1,0,422
+valve1/13,valve1,Inlet valve closed,Isolation Forest (tuned),0.9120075069189562,0.9419034370517091,331,12,68,410,1,1,2,422
+valve1/13,valve1,Inlet valve closed,PCA reconstruction error,0.9096437776906721,0.9412341391641236,335,6,64,416,1,1,1,422
+valve1/13,valve1,Inlet valve closed,Mahalanobis distance,0.9281260022093147,0.9502227826670442,333,3,66,419,1,1,1,422
+valve1/13,valve1,Inlet valve closed,Max |z| baseline,0.9206428393258026,0.9499384824742871,332,3,67,419,1,1,1,422
+valve1/13,valve1,Inlet valve closed,Ensemble (4 detectors),0.9211832899785007,0.9467099885910808,325,0,74,422,1,1,0,422
+valve1/13,valve1,Inlet valve closed,Isolation Forest (untuned),0.860848804475644,0.8473854265797995,21,0,378,422,1,1,0,422
+valve1/14,valve1,Inlet valve closed,Isolation Forest (tuned),0.9094946392108538,0.9388998834059694,316,1,83,420,1,1,1,421
+valve1/14,valve1,Inlet valve closed,PCA reconstruction error,0.9428738116074032,0.9619352862509418,348,0,51,421,1,1,0,421
+valve1/14,valve1,Inlet valve closed,Mahalanobis distance,0.9280088582501385,0.9543390498511493,347,24,52,397,1,1,3,421
+valve1/14,valve1,Inlet valve closed,Max |z| baseline,0.9107924204811314,0.9400505509975312,319,3,80,418,1,1,1,421
+valve1/14,valve1,Inlet valve closed,Ensemble (4 detectors),0.9336524208383191,0.9547971390893166,320,0,79,421,1,1,0,421
+valve1/14,valve1,Inlet valve closed,Isolation Forest (untuned),0.6805850731341417,0.6465195127710528,0,0,399,421,1,0,0,421
+valve1/15,valve1,Inlet valve closed,Isolation Forest (tuned),0.9196848841792844,0.9393457012548907,323,32,81,395,1,1,3,427
+valve1/15,valve1,Inlet valve closed,PCA reconstruction error,0.934078419551557,0.9517574394368523,339,59,65,368,1,1,4,427
+valve1/15,valve1,Inlet valve closed,Mahalanobis distance,0.9374405824657406,0.9523746264765702,377,121,27,306,1,1,5,427
+valve1/15,valve1,Inlet valve closed,Max |z| baseline,0.9362145523685859,0.9498454660649603,350,86,54,341,1,1,10,427
+valve1/15,valve1,Inlet valve closed,Ensemble (4 detectors),0.9307336471352053,0.9460894456393575,318,7,86,420,1,1,1,427
+valve1/15,valve1,Inlet valve closed,Isolation Forest (untuned),0.6214610336911911,0.5272550133635704,3,24,401,403,1,1,4,427
+valve2/0,valve2,Outlet valve closed,Isolation Forest (tuned),0.9696879158247498,0.9543207681265352,391,96,3,316,1,1,7,412
+valve2/0,valve2,Outlet valve closed,PCA reconstruction error,0.9951702725346212,0.9952373902158801,387,117,7,295,1,1,5,412
+valve2/0,valve2,Outlet valve closed,Mahalanobis distance,0.999488689566803,0.9994348375616189,387,123,7,289,1,1,5,412
+valve2/0,valve2,Outlet valve closed,Max |z| baseline,0.9931065497018383,0.9944907638044923,385,116,9,296,1,1,6,412
+valve2/0,valve2,Outlet valve closed,Ensemble (4 detectors),0.9932174363018087,0.9925476963922885,383,23,11,389,1,1,2,412
+valve2/0,valve2,Outlet valve closed,Isolation Forest (untuned),0.6648144497560495,0.6325917342309616,122,56,272,356,1,1,9,412
+valve2/1,valve2,Outlet valve closed,Isolation Forest (tuned),0.9224845283239445,0.9426932405079483,280,3,53,408,1,1,1,411
+valve2/1,valve2,Outlet valve closed,PCA reconstruction error,0.8775710016585929,0.9147906120823694,264,7,69,404,1,1,2,411
+valve2/1,valve2,Outlet valve closed,Mahalanobis distance,0.9109474437941592,0.9395286186582801,282,15,51,396,1,1,3,411
+valve2/1,valve2,Outlet valve closed,Max |z| baseline,0.9264483461563753,0.9475186360735466,283,12,50,399,1,1,1,411
+valve2/1,valve2,Outlet valve closed,Ensemble (4 detectors),0.9058547598693584,0.9361749503837952,269,0,64,411,1,1,0,411
+valve2/1,valve2,Outlet valve closed,Isolation Forest (untuned),0.6732498922279945,0.5941525832417505,0,0,333,411,1,0,0,411
+valve2/2,valve2,Outlet valve closed,Isolation Forest (tuned),0.9238493213359767,0.9440752628276595,343,40,52,375,1,1,6,415
+valve2/2,valve2,Outlet valve closed,PCA reconstruction error,0.9510385847186213,0.9669314971094192,359,44,36,371,1,1,3,415
+valve2/2,valve2,Outlet valve closed,Mahalanobis distance,0.9565105993594631,0.9715907020512354,369,49,26,366,1,1,5,415
+valve2/2,valve2,Outlet valve closed,Max |z| baseline,0.9349641604392253,0.9556896183332446,328,5,67,410,1,1,1,415
+valve2/2,valve2,Outlet valve closed,Ensemble (4 detectors),0.9343724264145189,0.9568474212018057,318,0,77,415,1,1,0,415
+valve2/2,valve2,Outlet valve closed,Isolation Forest (untuned),0.812829037669666,0.812773495062887,67,0,328,415,1,1,0,415
+valve2/3,valve2,Outlet valve closed,Isolation Forest (tuned),0.8796612460020722,0.937285754029721,309,49,86,232,1,1,4,281
+valve2/3,valve2,Outlet valve closed,PCA reconstruction error,0.8928600387404837,0.9455179271976738,315,0,80,281,1,1,0,281
+valve2/3,valve2,Outlet valve closed,Mahalanobis distance,0.8949952700572097,0.9466093622965959,316,0,79,281,1,1,0,281
+valve2/3,valve2,Outlet valve closed,Max |z| baseline,0.917032298752196,0.9552020064967083,324,0,71,281,1,1,0,281
+valve2/3,valve2,Outlet valve closed,Ensemble (4 detectors),0.9110050002252353,0.9526881328211279,307,0,88,281,1,1,0,281
+valve2/3,valve2,Outlet valve closed,Isolation Forest (untuned),0.7524392990675255,0.769184679851893,68,13,327,268,1,1,6,281
