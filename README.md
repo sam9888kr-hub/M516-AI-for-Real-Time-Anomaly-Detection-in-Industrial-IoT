@@ -1,7 +1,6 @@
-# Calibrate, Then Monitor: Early Fault Detection on the Real SKAB Pump Rig
+# M516 – AI for Real-Time Anomaly Detection in Industrial IoT
 
-M516 Business Project (reassessment). Student: Satyaam Kumar Attri
-GitHub: [add link] | Video: [add link]
+M516 Business Project . Student: Satyaam Kumar Attri
 
 Unsupervised anomaly detection on the real Skoltech Anomaly Benchmark (SKAB): 34 fault experiments and one fault-free run from a water-circulation pump rig, 8 sensors at 1 Hz. Each experiment is calibrated on its first 200 s and then monitored; four detectors (tuned Isolation Forest, PCA reconstruction error, Mahalanobis distance, max |z| rule) and an ensemble of them are compared; the untuned Isolation Forest is kept as a before-tuning reference.
 
