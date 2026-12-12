@@ -12,10 +12,6 @@ m516-skab-anomaly-detection/
 ├── M516_SKAB_Calibrate_Monitor.ipynb   ← Full analysis notebook
 ├── streamlit_app.py                    ← Interactive dashboard
 ├── pipeline.py                         ← Features, detectors, calibrate-then-monitor loop
-├── tune_if.py                          ← Isolation Forest grid search (valve1)
-├── tune_all.py, pick.py, ens.py        ← Window, threshold and persistence search; ensemble
-├── notebook.py                         ← Notebook source script
-├── make_flow.py                        ← Draws the flow diagram
 ├── data/                               ← SKAB CSV files (GPL-3.0)
 │   ├── valve1/                         ← 16 experiments (0–15), valve-closing faults
 │   ├── valve2/                         ← 4 experiments (0–3), valve-closing faults
