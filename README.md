@@ -12,10 +12,9 @@ m516-skab-anomaly-detection/
 ├── M516_SKAB_Calibrate_Monitor.ipynb   ← Full analysis notebook
 ├── streamlit_app.py                    ← Interactive dashboard
 ├── pipeline.py                         ← Features, detectors, calibrate-then-monitor loop
-├── data/                               ← SKAB CSV files (GPL-3.0)
-│   ├── valve1/                         ← 16 experiments (0–15), valve-closing faults
-│   ├── valve2/                         ← 4 experiments (0–3), valve-closing faults
-│   ├── other/                          ← 14 experiments (1–14), other faults
+├── data/                               ← Two SKAB CSV files (GPL-3.0)
+│   ├── valve1/
+│   │   └── 0.csv                      ← Valve-closing fault experiment 0
 │   └── anomaly-free/
 │       └── anomaly-free.csv            ← Fault-free run
 ├── figures/                            ← All generated plots, result CSVs and summary_stats.json
@@ -45,4 +44,4 @@ streamlit run streamlit_app.py
 
 ## Data
 
-The SKAB data is by Katser and Kozitsin (2020) and is released under GPL-3.0 (see `data/SKAB_LICENSE_GPL3.txt`). Source: https://github.com/waico/SKAB
+The SKAB data is by Katser and Kozitsin (2020) and is released under GPL-3.0. Source: https://github.com/waico/SKAB. This repository holds two files only; the notebook and dashboard expect the full SKAB folders (valve1, valve2, other, anomaly-free), which are available from the source above.
