@@ -9,7 +9,7 @@ Unsupervised anomaly detection on the real Skoltech Anomaly Benchmark (SKAB): 34
 
 ```
 m516-skab-anomaly-detection/
-├── M516_SKAB_Calibrate_Monitor.ipynb   ← Full analysis notebook
+├── Main(4).ipynb                       ← Full analysis notebook
 ├── streamlit_app.py                    ← Interactive dashboard
 ├── pipeline.py                         ← Features, detectors, calibrate-then-monitor loop
 ├── data/                               ← Two SKAB CSV files (GPL-3.0)
