@@ -1,7 +1,7 @@
 # M516 – AI for Real-Time Anomaly Detection in Industrial IoT
 
 M516 Business Project . Student: Satyaam Kumar Attri
-GitHub: [add link] | Video: [add link]
+ Video: https://youtu.be/FaOBnNolEkE
 
 Unsupervised anomaly detection on the real Skoltech Anomaly Benchmark (SKAB): 34 fault experiments and one fault-free run from a water-circulation pump rig, 8 sensors at 1 Hz. Each experiment is calibrated on its first 300 s, then monitored from second 300 on.
 
